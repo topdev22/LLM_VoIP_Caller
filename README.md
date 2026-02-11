@@ -45,5 +45,3 @@ python scripts/prepare_call.py +11234567890
 - Coqui TTS
 - Asterisk PBX
 
-**Author:**
-Dewayne Johnson (<dj@suncoast-software.com>)
